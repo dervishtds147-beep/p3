@@ -1,0 +1,778 @@
+
+body{
+    margin: auto;
+    padding: auto;
+    background-color:lightgrey;
+    width: 100%;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    color: black;
+    text-align: left;
+    line-height: 1.6;
+    box-sizing: border-box;
+    border: 5px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+.c1{
+    background-color: lightblue;
+    text-align: center;
+    padding: 5px;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+}
+.container1:hover{
+  background-color: aqua;
+}
+.container1:active{
+  background-color: rebeccapurple;
+}
+
+.container2:hover{
+  background-color:coral;
+}
+
+.container2:active{
+  background-color:cornflowerblue;
+}
+.container3:hover{
+  background-color:cyan;
+}
+
+.container3:active{
+  background-color:darkblue;
+}
+.container4:hover{
+  background-color:darkcyan;
+}
+.container4:active{
+  background-color:darkgoldenrod;
+}
+.container5:hover{
+  background-color:darkkhaki;
+}
+.container5:active{
+  background-color:darkmagenta;
+}
+.container6:hover{
+  background-color:brown;
+}
+.container6:active{
+  background-color:burlywood;
+}
+.container7:hover{
+  background-color:yellow
+}
+.container7:active{
+  background-color:yellowgreen;
+}
+.container8:hover{
+  background-color:wheat;
+}
+.container8:active{
+  background-color:violet;
+}
+.container9:hover{
+  background-color:teal;
+}
+.container9:active{
+  background-color:tan;
+}
+.container10:hover{
+  background-color:steelblue;
+}
+.container10:active{
+  background-color:springgreen;
+}
+.container11:hover{
+  background-color:skyblue;
+}
+.container11:active{
+  background-color:silver;
+}
+.container12:hover{
+  background-color:seagreen;
+}
+.container12:active{
+  background-color:sandybrown;
+}
+.container13:hover{
+  background-color:plum;
+}
+.container13:active{
+  background-color:pink;
+}
+.container14:hover{
+  background-color:darkred;
+}
+.container14:active{
+  background-color:darkorchid;
+}
+.container15:hover{
+  background-color:orangered;
+}
+.container15:active{
+  background-color:orange;
+}
+.container16:hover{
+  background-color:palevioletred;
+}
+.container16:active{
+  background-color:saddlebrown;
+}
+.container17:hover{
+  background-color:firebrick
+}
+.container18:hover{
+  background-color:fuchsia;
+}
+.container18:active{
+  background-color:forestgreen;
+}
+.container20:hover{
+  background-color: indigo;
+}
+.container20:active{
+  background-color: indianred;
+}
+.container21:hover{
+  background-color:crimson
+}
+.container21:active{
+  background-color:cornflowerblue;
+}
+.container22:hover{
+  background-color:goldenrod;
+}
+.container22:active{
+  background-color:gold;
+}
+.container23:hover{
+  background-color:lightcyan;
+}
+.container23:active{
+  background-color:lightcoral
+}
+.container24:hover{
+  background-color:lightsalmon;
+}
+.container24:active{
+  background-color:lightseagreen
+}
+.container25:hover{
+  background-color:magenta
+}
+.container25:active{
+  background-color:mediumaquamarine;
+}
+
+
+
+
+.container1 {
+   
+   
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+}
+.container1 h2{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: black;
+    border: 5px black solid;
+    border-radius: 5px ;
+}
+.container2 h2{
+   text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container2{
+    border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container3 h2{
+    text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container3{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container4 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container4{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container5 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container5{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+}
+.container6 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container6{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container7 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container7{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+   
+}
+.container8 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container8{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container9 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container9 {
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container10 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container10{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container11 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container11{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container12 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container12{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container13 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container13{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container14 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container14{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+   
+}
+.container15 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container15{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container16 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container16{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container17 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container17{
+     border: 2px solid black;
+    padding: 10;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container18 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container18{
+     border: 2px solid black;
+    padding: 10;
+    padding-bottom: 10px;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    
+}
+.container18 img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+   
+}
+.container19 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    font-size:30px;
+    padding: 5px;
+    background-color: lightblue;
+    
+    
+}
+.container20 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container20{
+  border: 2px solid black;
+    padding: 10;
+    padding-bottom: 10px;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+}
+.container20 img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}  
+.container21 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container21{
+  border: 2px solid black;
+    padding: 10;
+    padding-bottom: 10px;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+}
+.container21 img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container22 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container22{
+  border: 2px solid black;
+    padding: 10;
+    padding-bottom: 10px;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+}
+.container22 img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container23 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container23{
+  border: 2px solid black;
+    padding: 10;
+    padding-bottom: 10px;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+}
+.container23 img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container24 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container24{
+  border: 2px solid black;
+    padding: 10;
+    padding-bottom: 10px;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+}
+.container24 img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container25 h2{
+      text-align: center;
+   text-transform: uppercase;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container25{
+  border: 2px solid black;
+    padding: 10;
+    padding-bottom: 10px;
+      border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+}
+.container25 img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+} 
+.container1 video{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+} 
+.container2 img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+}
+.container12 img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    margin-bottom: 20px;
+}
+.container9 img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    margin-bottom: 20px;
+}
+
